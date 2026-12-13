@@ -1,0 +1,694 @@
+/* 1. Reset & Base Styles: Sets clean margins, box-sizing, font family, and soft hospital background colors. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f8fc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+a {
+  color: #0b5ed7;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+  color: #0a3678;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.sr-only {
+  display: none;
+}
+
+/* 2. Header & Navigation: Styles the top blue-and-white navigation bar shared across all 15 pages. */
+.site-header {
+  background-color: #0b5ed7;
+  color: #ffffff;
+  border-bottom: 3px solid #084298;
+}
+
+.header-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.brand-logo:hover {
+  text-decoration: none;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.nav-link {
+  color: #ffffff;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: #ffffff;
+  color: #0b5ed7;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* 3. Main Layout & Page Headers: Centers page content and styles top page banners and breadcrumbs. */
+.main-content {
+  max-width: 1150px;
+  margin: 25px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d6e4f0;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.page-header {
+  background-color: #e8f2ff;
+  border-left: 5px solid #0b5ed7;
+}
+
+.breadcrumb {
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.dashboard-top-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 4. Buttons & Badges: Provides consistent blue, white, warning, and danger button and status tag styles. */
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:hover {
+  text-decoration: none;
+  opacity: 0.92;
+}
+
+.btn-primary {
+  background-color: #0b5ed7;
+  color: #ffffff;
+  border-color: #0b5ed7;
+}
+
+.btn-secondary {
+  background-color: #64748b;
+  color: #ffffff;
+  border-color: #64748b;
+}
+
+.btn-outline {
+  background-color: #ffffff;
+  color: #0b5ed7;
+  border-color: #0b5ed7;
+}
+
+.btn-outline:hover {
+  background-color: #e8f2ff;
+}
+
+.btn-warning {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.badge-govt,
+.badge-dept,
+.badge-confirmed {
+  background-color: #dbeafe;
+  color: #0b5ed7;
+}
+
+.badge-private,
+.badge-completed {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-serving,
+.badge-waiting {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.badge-cancelled {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* 5. Hero & How-It-Works Sections: Styles the homepage welcome banner and 3-step guide boxes. */
+.hero-section {
+  background-color: #0b5ed7;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 25px;
+}
+
+.hero-section h1 {
+  color: #ffffff;
+  font-size: 30px;
+}
+
+.hero-section p {
+  max-width: 720px;
+  margin: 0 auto 20px auto;
+  font-size: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-section .btn-primary {
+  background-color: #ffffff;
+  color: #0b5ed7;
+}
+
+.hero-section .btn-secondary {
+  background-color: #084298;
+  border-color: #ffffff;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.step-item {
+  background-color: #f4f8fc;
+  border: 1px solid #d6e4f0;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+/* 6. Cards & Grids: Arranges hospital, doctor, department, and feature cards in clean responsive columns. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.hospital-card,
+.doctor-card,
+.dept-card,
+.feature-card {
+  background-color: #f9fcff;
+  border: 1px solid #cfe0f5;
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.doctor-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0b5ed7;
+  background-color: #e8f2ff;
+  margin-bottom: 10px;
+}
+
+.card-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 7. Forms & Inputs: Styles search filters, login/register boxes, booking forms, and dashboard forms. */
+.search-form,
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.search-form .form-group,
+.filter-form .form-group {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #1e293b;
+}
+
+.form-control,
+.form-control-sm {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #b6c9e2;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #0b5ed7;
+}
+
+.form-control-sm {
+  width: auto;
+  padding: 5px 8px;
+  font-size: 13px;
+}
+
+.form-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.inline-form {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+
+fieldset {
+  border: 1px solid #cfe0f5;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 15px;
+}
+
+legend {
+  font-weight: bold;
+  color: #0a3678;
+  padding: 0 6px;
+}
+
+.checkbox-group {
+  margin-bottom: 8px;
+}
+
+.days-fieldset label {
+  display: inline-block;
+  margin-right: 14px;
+  font-weight: normal;
+}
+
+/* 8. Auth, Booking & Symptom Helper: Styles centered login/register cards, medical disclaimer alerts, and results. */
+.auth-section,
+.booking-section {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.auth-card,
+.booking-card {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #d6e4f0;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.auth-switch {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.demo-portals {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #d6e4f0;
+}
+
+.alert-warning {
+  background-color: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #f59e0b;
+  color: #78350f;
+  padding: 14px 18px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.result-card,
+.booking-info-box {
+  background-color: #e8f2ff;
+  border: 1px solid #b6d4fe;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.highlight-dept {
+  color: #0b5ed7;
+}
+
+/* 9. Doctor Profile & Hospital Details: Styles doctor photos, ratings, facilities list, and patient reviews. */
+.profile-header-card {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.profile-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 3px solid #0b5ed7;
+  background-color: #e8f2ff;
+}
+
+.star-rating,
+.review-rating {
+  color: #d97706;
+  font-weight: bold;
+}
+
+.facilities-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.review-card {
+  background-color: #f9fcff;
+  border: 1px solid #d6e4f0;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+/* 10. Data Tables: Formats hospital, doctor, patient, and admin management tables cleanly. */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #d6e4f0;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.data-table th {
+  background-color: #0b5ed7;
+  color: #ffffff;
+}
+
+.data-table tr:nth-child(even) {
+  background-color: #f8fbff;
+}
+
+/* 11. Token Slip & Prescriptions: Styles the printable OPD token card and medical prescription slip. */
+.token-slip-card,
+.prescription-card {
+  max-width: 680px;
+  margin: 0 auto;
+  border: 2px solid #0b5ed7;
+  border-radius: 8px;
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+.slip-header,
+.prescription-header {
+  border-bottom: 2px dashed #b6d4fe;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.slip-highlight {
+  display: flex;
+  justify-content: space-around;
+  background-color: #e8f2ff;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.token-number,
+.estimated-time {
+  display: block;
+  font-size: 28px;
+  color: #0b5ed7;
+}
+
+.slip-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+.slip-details-table th,
+.slip-details-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 8px;
+  text-align: left;
+}
+
+.slip-instructions {
+  background-color: #f4f8fc;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.slip-actions,
+.prescription-actions {
+  text-align: center;
+  margin-top: 16px;
+}
+
+/* 12. Dashboards & Contact Layout: Styles live queue boxes, admin stat counters, and two-column contact layout. */
+.token-status-grid,
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.status-box,
+.stat-card {
+  background-color: #e8f2ff;
+  border: 1px solid #b6d4fe;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+}
+
+.now-serving-number,
+.your-token-number,
+.stat-number {
+  display: block;
+  font-size: 26px;
+  font-weight: bold;
+  color: #0b5ed7;
+  margin-top: 4px;
+}
+
+.admin-form {
+  background-color: #f8fbff;
+  border: 1px solid #cfe0f5;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+}
+
+.faq-box {
+  margin-top: 16px;
+  background-color: #f4f8fc;
+  padding: 14px;
+  border-radius: 6px;
+}
+
+/* 13. Footer: Styles the dark-blue bottom site footer with quick links and portal shortcuts. */
+.site-footer {
+  background-color: #0a3678;
+  color: #ffffff;
+  margin-top: 40px;
+  padding-top: 28px;
+}
+
+.footer-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 20px 20px 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 24px;
+}
+
+.site-footer h3,
+.site-footer h4 {
+  color: #ffffff;
+}
+
+.site-footer ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.site-footer li {
+  margin-bottom: 6px;
+}
+
+.site-footer a {
+  color: #dbeafe;
+}
+
+.copyright {
+  background-color: #072757;
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+/* 14. Mobile & Print Responsiveness: Stacks layouts on small screens and hides menus when printing slips. */
+@media (max-width: 768px) {
+  .header-container,
+  .profile-header-card,
+  .slip-highlight {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .steps-grid,
+  .contact-layout,
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .data-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .slip-actions,
+  .prescription-actions,
+  .page-header {
+    display: none;
+  }
+
+  section {
+    border: none;
+    padding: 0;
+  }
+}
